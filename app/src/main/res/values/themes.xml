@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="CalcButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">64dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="CalcButton.Number" parent="CalcButton">
+        <item name="android:backgroundTint">#333333</item>
+    </style>
+
+    <style name="CalcButton.Operator" parent="CalcButton">
+        <item name="android:backgroundTint">#F57C00</item>
+    </style>
+
+    <style name="CalcButton.Scientific" parent="CalcButton">
+        <item name="android:backgroundTint">#212121</item>
+    </style>
+
+    <style name="CalcButton.Action" parent="CalcButton">
+        <item name="android:backgroundTint">#D32F2F</item>
+    </style>
+
+    <style name="CalcButton.Equal" parent="CalcButton">
+        <item name="android:backgroundTint">#388E3C</item>
+    </style>
+
+</resources>
